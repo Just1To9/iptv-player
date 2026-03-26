@@ -1,0 +1,6 @@
+{
+  "appId": "com.iptv.player",
+  "appName": "iptv-player",
+  "webDir": "web/dist",
+  "bundledWebRuntime": false
+}
